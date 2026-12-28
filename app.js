@@ -1,7 +1,7 @@
 // Shared renderer. Each page defines window.PAGE. Question: [text, correct, wrong, wrong, wrong, explanation?]
 (function(){
   const P=window.PAGE||{},main=document.getElementById('main');
-  const nav=[['index.html','Home']].concat(Array.from({length:13},(_,i)=>[`chapter${i+1}.html`,String(i+1)]),[['mta.html','MTA'],['final.html','Final']]);
+  const nav=[['index.html','Home']].concat(Array.from({length:13},(_,i)=>[`chapter${i+1}.html`,String(i+1)]),[['mta.html','MTA'],['practice.html','Practice'],['final.html','Final']]);
   const here=(location.pathname.split('/').pop()||'index.html').replace(/^(\w+)$/,'$1.html');
   const store={get(k){try{return localStorage.getItem('tm129-'+k)}catch(e){return null}},set(k,v){try{localStorage.setItem('tm129-'+k,v)}catch(e){}}};
   const hd=document.createElement('header');hd.className='top';

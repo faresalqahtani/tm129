@@ -74,3 +74,5 @@ textarea{width:100%;min-height:76px;border:0;border-radius:8px;padding:11px;font
 .calc th,.calc td{padding:8px 7px}
 @media(max-width:560px){body{font-size:16.5px}h1{font-size:27px}h2{font-size:22px}table{font-size:14.5px}th,td{padding:8px 9px}.calc table{font-size:14px}.calc th,.calc td{padding:8px 5px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.src{font-size:14.5px;color:var(--dim);margin:-6px 0 12px}
+.formula{overflow-wrap:anywhere}
