@@ -76,3 +76,7 @@ textarea{width:100%;min-height:76px;border:0;border-radius:8px;padding:11px;font
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .src{font-size:14.5px;color:var(--dim);margin:-6px 0 12px}
 .formula{overflow-wrap:anywhere}
+.mark{display:inline-block;font-size:13.5px;font-weight:600;color:var(--deep);background:var(--orange);border-radius:5px;padding:1px 8px;white-space:nowrap}
+.mk{display:flex;gap:6px;flex-wrap:wrap}.mk .nb{border-color:var(--line)}
+.ex{border-top:1px solid var(--line)}
+@media(max-width:560px){.ans.box{padding:10px 8px}.ans .calc th,.ans .calc td{padding:8px 4px}}
